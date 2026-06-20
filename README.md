@@ -1,0 +1,1 @@
+# operasi---dasar---sinyal---citra-
